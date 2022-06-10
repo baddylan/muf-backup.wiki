@@ -1,7 +1,7 @@
-#Installing Guest.muf (#72)
+# Installing Guest.muf (#72)
 This page will tell you how to install the multi-guest.muf program.
 
-##No-nonsense setup instructions:
+## No-nonsense setup instructions:
 
 1. Edit the $defines in the file, create and set the program to W and L
 
